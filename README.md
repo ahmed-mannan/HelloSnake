@@ -8,7 +8,7 @@ A Snake game where an AI agent learns to play on its own using Deep Q-Learning (
 
 > The agent starts by moving randomly, then progressively learns to chase food and avoid walls over ~100–200 games.
 
-Will add image soon
+<img width="1536" height="864" alt="HelloSnake_Demo" src="https://github.com/user-attachments/assets/cac882b7-a638-4ef1-9dd4-5e358fddee12" />
 
 ---
 
